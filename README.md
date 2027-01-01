@@ -1,6 +1,7 @@
 # ABC Corporation: From Forecast Model to Reporting Dashboard
 
 **Author:** Indrani Lingappen-Moodley
+
 **Focus:** Finance reporting, financial modelling, Power Query and Power BI
 
 This portfolio follows one fictional company, **ABC Corporation**, through three stages of work. A quarterly three-statement forecast is reshaped with Power Query into a reporting dataset, then turned into an interactive Power BI dashboard on sales, margin, costs and stock.
@@ -159,4 +160,5 @@ The same ABC Corporation story, rebuilt as an interactive report on sales perfor
 **Opening the Power BI file:** it needs Power BI Desktop (free, Windows). To refresh the data, repoint the data source to the included working-papers workbook, `Company_ABC_Power_BI_WP.xlsx` (Home → Transform data → Data source settings → Change Source). All six tables read from that one workbook, so a single change updates them all.
 
 *Each workbook also has its own Model Notes tab with the detail behind these summaries.*
+
 © 2027 Indrani Lingappen-Moodley. All rights reserved. Fictional practice data.
