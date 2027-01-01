@@ -159,3 +159,4 @@ The same ABC Corporation story, rebuilt as an interactive report on sales perfor
 **Opening the Power BI file:** it needs Power BI Desktop (free, Windows). To refresh the data, repoint the data source to the included working-papers workbook, `Company_ABC_Power_BI_WP.xlsx` (Home → Transform data → Data source settings → Change Source). All six tables read from that one workbook, so a single change updates them all.
 
 *Each workbook also has its own Model Notes tab with the detail behind these summaries.*
+© 2027 Indrani Lingappen-Moodley. All rights reserved. Fictional practice data.
